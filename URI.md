@@ -8,7 +8,7 @@
   * [메뉴선택_상세](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A9%94%EB%89%B4-%EC%84%A0%ED%83%9D)
   * [메뉴선택_주문](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A9%94%EB%89%B4-%EC%84%A0%ED%83%9D-%EC%A3%BC%EB%AC%B8)
   * [상세 이력 확인](https://github.com/OrlaProject/Orla_Server/wiki/%EC%83%81%EC%84%B8-%EC%9D%B4%EB%A0%A5-%ED%99%95%EC%9D%B8)
-  * [상세 이력 확인]
+  * [주문 정보 확인](https://github.com/OrlaProject/Orla_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%A0%95%EB%B3%B4-%ED%99%95%EC%9D%B8)
   * [내 주문 재료 확인]
 
 * 관리자용 어플리케이션
