@@ -6,6 +6,7 @@
   * [자주 가는 매장](https://github.com/OrlaProject/Orla_Server/wiki/%EC%9E%90%EC%A3%BC-%EA%B0%80%EB%8A%94-%EB%A7%A4%EC%9E%A5)
   * [메뉴선택](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A9%94%EB%89%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%84%A0%ED%83%9D)
   * [메뉴선택_상세](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A9%94%EB%89%B4-%EC%84%A0%ED%83%9D)
+  * [메뉴선택_주문](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A9%94%EB%89%B4-%EC%84%A0%ED%83%9D-%EC%A3%BC%EB%AC%B8)
   * [메뉴 상세 정보 확인]
   * [상세 이력 확인]
   * [내 주문 재료 확인]
