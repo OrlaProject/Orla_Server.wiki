@@ -12,7 +12,7 @@
   * [내 주문 재료 확인](https://github.com/OrlaProject/Orla_Server/wiki/%EB%82%B4-%EC%A3%BC%EB%AC%B8-%EC%9E%AC%EB%A3%8C-%ED%99%95%EC%9D%B8)
 
 * 관리자용 어플리케이션
-  * [주문 내역 조회]()
+  * [주문 내역 조회](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)
   * [사진 전송]()
   * [원재료 이력 리스트]()
   * [원재료 이력 제공]()
