@@ -1,7 +1,7 @@
 ## Orla Server
 ### Created/Edited by SangyunLEE
 * 메인 어플리케이션
-  * [매장 검색]
+  * [매장 검색](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A7%A4%EC%9E%A5-%EA%B2%80%EC%83%89)
   * [가까운 매장](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%84%A0%ED%83%9D)
   * [자주 가는 매장]
   * [메뉴 리스트 선택]
