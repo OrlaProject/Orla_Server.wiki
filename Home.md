@@ -3,7 +3,7 @@
 * 메인 어플리케이션
   * [매장 검색](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A7%A4%EC%9E%A5-%EA%B2%80%EC%83%89)
   * [가까운 매장](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%84%A0%ED%83%9D)
-  * [자주 가는 매장]
+  * [자주 가는 매장](https://github.com/OrlaProject/Orla_Server/wiki/%EC%9E%90%EC%A3%BC-%EA%B0%80%EB%8A%94-%EB%A7%A4%EC%9E%A5)
   * [메뉴 리스트 선택]
   * [메뉴 선택]
   * [메뉴 상세 정보 확인]
