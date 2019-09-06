@@ -15,6 +15,6 @@
   * [주문 내역 조회](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)
   * [사진 전송](https://github.com/OrlaProject/Orla_Server/wiki/%EC%82%AC%EC%A7%84-%EC%A0%84%EC%86%A1)
   * [원재료 이력 리스트](https://github.com/OrlaProject/Orla_Server/wiki/%EC%9B%90%EC%9E%AC%EB%A3%8C-%EC%9D%B4%EB%A0%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-  * [원재료 이력 제공]()
+  * [원재료 이력 제공](https://github.com/OrlaProject/Orla_Server/wiki/%EC%9B%90%EC%9E%AC%EB%A3%8C-%EC%9D%B4%EB%A0%A5-%EC%A0%9C%EA%B3%B5)
   * [원재료 번호 전송]()
 
