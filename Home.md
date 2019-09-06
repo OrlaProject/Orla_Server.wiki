@@ -1,8 +1,8 @@
 ## Orla Server
 ### Created/Edited by SangyunLEE
 * 메인 어플리케이션
-  * [매장 찾기]()
-  * [매장 선택]()
+  * [매장 찾기]
+  * [매장 선택](https://github.com/OrlaProject/Orla_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%84%A0%ED%83%9D)
   * [메뉴 리스트 선택](https://github.com/OrlaProject/Orla_Server/wiki)
   * [메뉴 선택]()
   * [메뉴 상세 정보 확인]()
